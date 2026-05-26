@@ -1,0 +1,38 @@
+# =========================
+# Python Cache Files
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+
+# =========================
+# Logs & Reports (your project output)
+# =========================
+logs/
+reports/
+*.log
+
+# =========================
+# System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE Files (VS Code / PyCharm)
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Python Debug Files
+# =========================
+*.pdb
